@@ -657,11 +657,11 @@ nav a{
     gap:40px;
 }
 .contact-info{
-    background:#0b3d91;
+    background:#240b91;
     color:white;
     padding:40px;
     border-radius:12px;
-    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    box-shadow:0 10px 25px rgba(65, 24, 179, 0.15);
 }
 .contact-info h2{
     margin-bottom:25px;
@@ -694,7 +694,7 @@ nav a{
 }
 .contact-form input:focus,
 .contact-form textarea:focus{
-    border-color:#0b3d91;
+    border-color:#2f0b91;
     box-shadow:0 0 8px rgba(11,61,145,.3);
 }
 .contact-form textarea{
@@ -703,7 +703,7 @@ nav a{
 .contact-form .btn{
     width:100%;
     padding:15px;
-    background:#0b3d91;
+    background:#140b91;
     color:white;
     border:none;
     border-radius:8px;
@@ -714,128 +714,88 @@ nav a{
     background:gold;
     color:#000;
 }
-/* ==========================
-   FINAL RESPONSIVE + HAMBURGER
-========================== */
-
 .menu-toggle{
     display:none;
     color:white;
     font-size:30px;
     cursor:pointer;
 }
-
 @media(max-width:900px){
-
 header{
     padding:15px 20px;
 }
-
 .contact-container{
     grid-template-columns:1fr;
 }
-
 .about-content,
 .profile{
     text-align:center;
 }
-
 .about-text,
 .profile-info{
     max-width:100%;
 }
-
 .about-image img,
 .profile-image img{
     width:100%;
     max-width:350px;
 }
-
 }
-
-
 @media(max-width:768px){
-
 body{
     padding-top:90px;
 }
-
-
 header{
     flex-direction:row;
     justify-content:space-between;
     align-items:center;
 }
-
-
 .menu-toggle{
     display:block;
 }
-
-
 nav{
     position:absolute;
     top:70px;
     left:0;
     width:100%;
     background:#0b3d91;
-
     display:none;
     flex-direction:column;
     text-align:center;
-
     padding:20px 0;
 }
-
-
 nav.active{
     display:flex;
 }
-
-
 nav a{
     margin:10px 0;
     font-size:16px;
 }
-
-
 .hero{
     min-height:auto;
     padding:70px 20px;
 }
-
-
 .hero h1{
     font-size:32px;
 }
-
-
 .hero p{
     font-size:17px;
 }
-
-
 .hero-buttons{
     display:flex;
     flex-direction:column;
     align-items:center;
 }
-
-
 .btn{
     width:90%;
     text-align:center;
 }
-
-
 .categories h2,
 .featured h2,
 .events h2,
 .about-text h2{
     font-size:30px;
 }
-
-
 .cards,
 .talent-container,
 .event-container,
@@ -843,102 +803,65 @@ nav a{
 .gallery-container{
     grid-template-columns:1fr;
 }
-
-
 .about-hero,
 .talents-hero{
     height:auto;
     padding:70px 20px;
 }
-
-
 .about-hero h1,
 .talents-hero h1{
     font-size:35px;
 }
-
-
 .about-hero p,
 .talents-hero p{
     font-size:17px;
 }
-
-
 .gallery-container{
     padding:20px;
 }
-
-
 .filter-section{
     padding:20px;
 }
-
-
 .filter-section button{
     width:100%;
 }
-
-
 .contact-hero{
     padding:60px 15px;
 }
-
-
 .contact-hero h1{
     font-size:30px;
 }
-
-
 .contact-info,
 .contact-form{
     padding:25px;
 }
-
-
 .stats{
     padding:50px 5%;
 }
-
-
 .stat-box h2{
     font-size:35px;
 }
-
-
 footer{
     padding:20px 10px;
 }
-
 }
-
-
 @media(max-width:480px){
-
 header h2{
     font-size:20px;
 }
-
-
 .hero h1{
     font-size:27px;
 }
-
-
 .hero p{
     font-size:15px;
 }
-
-
 .btn{
     font-size:16px;
     padding:12px 20px;
 }
-
-
 .talent-card img,
 .gallery-card img,
 .gallery-card video{
     height:200px;
 }
-
 }
