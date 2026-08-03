@@ -214,3 +214,26 @@ if(forgotPassword){
     });
 
 }
+/* ==========================
+   PROTECT HOME PAGE
+========================== */
+
+import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-auth.js";
+
+
+const currentPage = window.location.pathname;
+
+
+if(currentPage.includes("index.html") || currentPage.endsWith("/")){
+
+    onAuthStateChanged(auth, (user)=>{
+
+        if(!user){
+
+            window.location.href = "login.html";
+
+        }
+
+    });
+
+}
