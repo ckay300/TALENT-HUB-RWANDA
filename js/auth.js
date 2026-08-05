@@ -126,7 +126,7 @@ if(loginForm){
 
 
             
-            window.location.href = "index.html";
+           window.location.href = "home.html";
 
 
         }catch(error){
@@ -160,7 +160,7 @@ if(logoutBtn){
             await signOut(auth);
 
             
-            window.location.href = "login.html";
+            window.location.href = "index.html";
 
 
         }catch(error){
