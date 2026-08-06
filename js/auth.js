@@ -224,7 +224,7 @@ import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.0.0/fi
 const currentPage = window.location.pathname;
 
 
-if(currentPage.includes("index.html") || currentPage.endsWith("/")){
+if(currentPage.includes("home.html")){
 
     onAuthStateChanged(auth, (user)=>{
 
