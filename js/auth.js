@@ -230,7 +230,7 @@ if(currentPage.includes("index.html") || currentPage.endsWith("/")){
 
         if(!user){
 
-            window.location.href = "login.html";
+            window.location.href = "index.html";
 
         }
 
